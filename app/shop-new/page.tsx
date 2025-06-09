@@ -63,7 +63,7 @@ const sliderGroups: SlideItem[][] = [
 export default function ShopNew() {
   return (
     <div className="shop-new bg-white">
-      <h1 className="text-2xl font-semibold mb-6 text-center p-10 text-black">Shop New Bikes</h1>
+      <h1 className="text-2xl font-semibold text-center pt-8 text-black">Shop New Bikes</h1>
       <SliderGrid groups={sliderGroups} />
     </div>
   );
