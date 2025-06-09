@@ -6,13 +6,17 @@ const sliderGroups: SlideItem[][] = [
     {
       src: "/images/Aventure2-St-black1-768x512.jpg",
       title: "Aventure 2",
-      description: "Sturdy commuter e-bike.",
+      description: [
+        "Sturdy commuter e-bike",
+        "Up to 60 mile range",
+        "Class 3 (28 mph) capable",
+      ],
       price: "$2,799",
     },
     {
       src: "/images/Aventure2-St-black2-768x512.jpg",
       title: "Aventure 2",
-      description: "Sturdy commuter e-bike.",
+      description: "Sturdy commuter e-bike.\nLong range battery.",
       price: "$2,799",
     },
   ],
