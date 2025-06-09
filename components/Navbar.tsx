@@ -14,7 +14,7 @@ export default function Navbar() {
       <nav className="container mx-auto flex items-center justify-between p-4">
         <Link href="/" className="flex items-center text-lg font-semibold">
           <Image
-            src="/logo.svg"
+            src="/logo.png"
             alt="Endless Trails E-Bikes Logo"
             width={40}
             height={40}
