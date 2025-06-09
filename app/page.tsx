@@ -26,7 +26,13 @@ export default function Home() {
   return (
     <div>
       <div className="relative text-center">
-        <Image src="/banner.jpg" alt="Banner" width={1200} height={300} className="w-full" />
+        <Image
+          src="/banner.jpg"
+          alt="Banner"
+          width={1200}
+          height={200}
+          className="w-full h-48 object-cover sm:h-64"
+        />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-gray-800 bg-white/50 p-4">
           <h1 className="text-4xl font-bold">Welcome to Endless Trails E-Bikes</h1>
           <p className="mt-2 text-lg">Find your perfect electric ride today.</p>

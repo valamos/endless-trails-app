@@ -47,10 +47,16 @@ export default function Navbar() {
             <Link href="/">Home</Link>
           </li>
           <li>
-            <Link href="#">About</Link>
+            <Link href="/shop-new">Shop New</Link>
           </li>
           <li>
-            <Link href="#">Contact</Link>
+            <Link href="/shop-used">Shop Used</Link>
+          </li>
+          <li>
+            <Link href="/rentals">Rentals</Link>
+          </li>
+          <li>
+            <Link href="/repairs">Repairs</Link>
           </li>
         </ul>
       </nav>
@@ -62,13 +68,23 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <Link href="#" onClick={() => setIsOpen(false)}>
-              About
+            <Link href="/shop-new" onClick={() => setIsOpen(false)}>
+              Shop New
             </Link>
           </li>
           <li>
-            <Link href="#" onClick={() => setIsOpen(false)}>
-              Contact
+            <Link href="/shop-used" onClick={() => setIsOpen(false)}>
+              Shop Used
+            </Link>
+          </li>
+          <li>
+            <Link href="/rentals" onClick={() => setIsOpen(false)}>
+              Rentals
+            </Link>
+          </li>
+          <li>
+            <Link href="/repairs" onClick={() => setIsOpen(false)}>
+              Repairs
             </Link>
           </li>
         </ul>
