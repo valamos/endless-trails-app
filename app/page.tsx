@@ -30,19 +30,28 @@ export default function Home() {
           src="/banner.jpg"
           alt="Banner"
           width={1200}
-          height={200}
-          className="w-full h-48 object-cover sm:h-64"
+          height={400}
+          className="w-full h-[300px] sm:h-[400px] md:h-[500px] object-cover"
+          priority
         />
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-gray-800 bg-white/50 p-4">
-          <h1 className="text-4xl font-bold">Welcome to Endless Trails E-Bikes</h1>
-          <p className="mt-2 text-lg">Find your perfect electric ride today.</p>
-          <button className="mt-4 px-6 py-2 bg-blue-500 text-white rounded">Shop Now</button>
+        <div className="absolute inset-0 flex flex-col items-center justify-center text-white bg-black/60 p-6 sm:p-8">
+          <h1 className="text-3xl sm:text-5xl font-bold drop-shadow-lg">
+            Welcome to Endless Trails E-Bikes
+          </h1>
+          <p className="mt-3 text-base sm:text-xl drop-shadow-md max-w-2xl">
+            Find your perfect electric ride today.
+          </p>
+          <button className="mt-6 px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium">
+            Shop Now
+          </button>
         </div>
       </div>
 
-      <section className="max-w-5xl mx-auto py-12">
-        <h2 className="text-xl font-semibold mb-6 text-center">Featured E-Bikes</h2>
-        <div className="grid md:grid-cols-3 gap-6">
+      <section className="max-w-6xl mx-auto py-16 px-4 sm:px-6">
+        <h2 className="text-2xl sm:text-3xl font-semibold mb-8 text-center">
+          Featured E-Bikes
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
           {bikes.map((bike) => (
             <BikeCard key={bike.title} {...bike} />
           ))}
@@ -51,4 +60,3 @@ export default function Home() {
     </div>
   );
 }
-

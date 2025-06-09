@@ -30,15 +30,15 @@ export default function ImageSlider({ items }: ImageSliderProps) {
   const { src, title, description, price } = items[index];
 
   return (
-    <div className="w-[600px] mx-auto bg-black text-white p-2 rounded-lg">
+    <div className="w-full max-w-[90vw] sm:max-w-[600px] mx-auto bg-gray-100 text-black p-4 rounded-lg shadow-lg">
       <div className="flex items-center">
         <button
           onClick={prev}
-          className="p-2 rounded-full"
+          className="p-2 rounded-full hover:bg-gray-200 transition-colors"
           aria-label="Previous slide"
         >
           <svg
-            className="w-6 h-6"
+            className="w-6 h-6 sm:w-8 sm:h-8"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -52,22 +52,23 @@ export default function ImageSlider({ items }: ImageSliderProps) {
             />
           </svg>
         </button>
-        <div className="relative flex-grow h-[400px] overflow-hidden rounded-lg mx-2">
+        <div className="relative flex-grow h-[50vw] sm:h-[35vw] md:h-[30vw] max-h-[40vh] overflow-hidden rounded-lg mx-2 sm:mx-4">
           <Image
             src={src}
             alt={title || "slide"}
             fill
-            sizes="(max-width: 600px) 100vw, 600px"
+            sizes="(max-width: 640px) 90vw, 600px"
             className="object-contain w-full h-full"
+            priority
           />
         </div>
         <button
           onClick={next}
-          className="p-2 rounded-full"
+          className="p-2 rounded-full hover:bg-gray-200 transition-colors"
           aria-label="Next slide"
         >
           <svg
-            className="w-6 h-6"
+            className="w-6 h-6 sm:w-8 sm:h-8"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
@@ -82,10 +83,10 @@ export default function ImageSlider({ items }: ImageSliderProps) {
           </svg>
         </button>
       </div>
-      <div className="mt-2 text-center">
-        {title && <h3 className="text-lg font-semibold">{title}</h3>}
-        {description && <p className="text-sm">{description}</p>}
-        {price && <p className="text-blue-600 font-semibold mt-2">{price}</p>}
+      <div className="mt-4 text-center mb-6">
+        {title && <h3 className="text-base sm:text-lg md:text-xl font-semibold mt-2">{title}</h3>}
+        {description && <p className="text-xs sm:text-sm md:text-base mt-2">{description}</p>}
+        {price && <p className="text-cyan-400 font-semibold mt-2 text-sm sm:text-base">{price}</p>}
       </div>
     </div>
   );
