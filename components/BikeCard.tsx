@@ -15,7 +15,7 @@ export default function BikeCard({ src, title, description, price }: BikeCardPro
         alt={title}
         width={500}
         height={300}
-        className="w-full h-32 object-cover"
+        className="w-full h-48 object-cover"
       />
       <div className="p-4">
         <h3 className="text-lg font-semibold mb-1">{title}</h3>
