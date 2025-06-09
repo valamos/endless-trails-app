@@ -68,6 +68,11 @@ export default function Navbar() {
               Repairs
             </Link>
           </li>
+          <li>
+            <Link href="/contact" className="hover:text-gray-600 transition-colors">
+              Contact
+            </Link>
+          </li>
         </ul>
       </nav>
       <div
@@ -125,6 +130,15 @@ export default function Navbar() {
               onClick={() => setIsOpen(false)}
             >
               Repairs
+            </Link>
+          </li>
+          <li>
+            <Link
+              href="/contact"
+              className="block py-2 hover:text-gray-600 transition-colors"
+              onClick={() => setIsOpen(false)}
+            >
+              Contact
             </Link>
           </li>
         </ul>
