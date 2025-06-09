@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,10 +10,17 @@ export default function Navbar() {
   const toggleMenu = () => setIsOpen(!isOpen);
 
   return (
-    <header className="bg-gray-800 text-white">
+    <header className="bg-gray-100 text-gray-900">
       <nav className="container mx-auto flex items-center justify-between p-4">
-        <Link href="/" className="text-lg font-semibold">
-          Endless Trails
+        <Link href="/" className="flex items-center text-lg font-semibold">
+          <Image
+            src="/logo.svg"
+            alt="Endless Trails E-Bikes Logo"
+            width={40}
+            height={40}
+            className="mr-2"
+          />
+          Endless Trails E-Bikes
         </Link>
         <button
           className="sm:hidden"
@@ -34,7 +42,7 @@ export default function Navbar() {
             />
           </svg>
         </button>
-        <ul className="hidden sm:flex gap-4">
+        <ul className="hidden sm:flex gap-4 text-gray-900">
           <li>
             <Link href="/">Home</Link>
           </li>
@@ -47,7 +55,7 @@ export default function Navbar() {
         </ul>
       </nav>
       {isOpen && (
-        <ul className="sm:hidden bg-gray-700 p-4 space-y-2">
+        <ul className="sm:hidden bg-gray-200 text-gray-900 p-4 space-y-2">
           <li>
             <Link href="/" onClick={() => setIsOpen(false)}>
               Home
