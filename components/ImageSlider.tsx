@@ -5,20 +5,28 @@ import Image from "next/image";
 
 export interface SlideItem {
   src: string;
+}
+
+export interface SlideInfo {
+  /**
+   * Title of the product displayed below the slider.
+   */
   title?: string;
   /**
    * Description text. Use a string for simple paragraphs or an array of
    * strings to display bullet points.
    */
   description?: string | string[];
+  /** Price shown under the description. */
   price?: string;
 }
 
-interface ImageSliderProps {
+interface ImageSliderProps extends SlideInfo {
+  /** Array of images to cycle through. */
   items: SlideItem[];
 }
 
-export default function ImageSlider({ items }: ImageSliderProps) {
+export default function ImageSlider({ items, title, description, price }: ImageSliderProps) {
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
@@ -34,7 +42,7 @@ export default function ImageSlider({ items }: ImageSliderProps) {
   const prev = () => setIndex((index - 1 + items.length) % items.length);
   const next = () => setIndex((index + 1) % items.length);
 
-  const { src, title, description, price } = items[index];
+  const { src } = items[index];
 
   return (
     <div className="w-full max-w-[90vw] sm:max-w-[600px] mx-auto bg-gray-100 text-black p-4 rounded-lg shadow-lg">
