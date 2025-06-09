@@ -30,7 +30,7 @@ export default function ImageSlider({ items }: ImageSliderProps) {
           alt={title || "slide"}
           width={800}
           height={400}
-          className="w-full h-64 object-cover"
+          className="w-full h-100 object-cover"
         />
       </div>
       <div className="text-center mt-4">
@@ -44,14 +44,14 @@ export default function ImageSlider({ items }: ImageSliderProps) {
       </div>
       <button
         onClick={prev}
-        className="absolute left-0 top-1/2 -translate-y-1/2 bg-white/70 p-2 rounded-full"
+        className="absolute left-0 top-50 -translate-y-1/2 p-2 rounded-full"
         aria-label="Previous slide"
       >
         ←
       </button>
       <button
         onClick={next}
-        className="absolute right-0 top-1/2 -translate-y-1/2 bg-white/70 p-2 rounded-full"
+        className="absolute right-0 top-50 -translate-y-1/2 p-2 rounded-full"
         aria-label="Next slide"
       >
         →
