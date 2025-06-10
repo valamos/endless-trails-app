@@ -1,24 +1,25 @@
 import Image from "next/image";
 import BikeCard from "../components/BikeCard";
+import Link from "next/link";
 
 const bikes = [
   {
-    title: "Trail Blazer 3000",
-    description: "A reliable e-bike for everyday adventures.",
-    price: "$2,499",
-    src: "/images/Aventure-black3-1024x682.jpg",
+    title: "Velotric Adventure Step Through",
+    description: "One left in stock! Color as shown.",
+    price: "$1,299",
+    src: "/images/Aventure-Step-sand-4-768x512.jpg",
   },
   {
-    title: "City Cruiser Pro",
-    description: "Navigate urban streets with ease and style.",
+    title: "Velotric Discover 2",
+    description: "Navigate the streets with ease and style.",
     price: "$1,999",
-    src: "/images/Aventure-black3-1024x682.jpg",
+    src: "/images/bluediscover-1-768x485.png",
   },
   {
-    title: "Mountain Master X",
-    description: "Conquer tough terrains with powerful motors.",
-    price: "$2,899",
-    src: "/images/Aventure-black3-1024x682.jpg",
+    title: "Velotric Nobmad",
+    description: "Conquer any terrain.",
+    price: "$1,499",
+    src: "/images/greynomad-1-768x492.png",
   },
 ];
 
@@ -41,9 +42,12 @@ export default function Home() {
           <p className="mt-3 text-base sm:text-xl drop-shadow-md max-w-2xl">
             Find your perfect electric ride today.
           </p>
-          <button className="mt-8 px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium">
+          <Link
+            href="/shop-new"
+            className="mt-8 px-8 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-lg font-medium"
+          >
             Shop Now
-          </button>
+          </Link>
         </div>
       </div>
 

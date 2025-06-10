@@ -121,26 +121,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Camo (shown)",
     ],
     price: "$1,999.00",
-  },
-    {
-    items: [
-      { src: "/images/Aventure2-St-black1-768x512.jpg" },
-      { src: "/images/Aventure2-St-black2-768x512.jpg" },
-      { src: "/images/Aventure2-St-black3-768x512.jpg" },
-      { src: "/images/Aventure2-St-black4-768x512.jpg" },
-    ],
-    title: "Aventure.2 Step Through Ebike",
-    description: [
-      "400 lbs Payload Capacity",
-      "750W Power Motor",
-      "28 Mph Top Speed",
-      "Up to 60 Mile Range",
-      "4″ Fat Tires",
-      "iOS, Android Compatible",
-      "Color: Black",
-    ],
-    price: "$1999.00",
-  },
+  },    
 ];
 
 export default function ShopNew() {

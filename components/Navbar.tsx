@@ -16,11 +16,10 @@ export default function Navbar() {
           <Image
             src="/logo.png"
             alt="Endless Trails E-Bikes Logo"
-            width={36}
-            height={36}
+            width={125}
+            height={125}
             className="mr-2"
           />
-          <span className="text-base sm:text-lg">Endless Trails E-Bikes</span>
         </Link>
         <button
           className="md:hidden"
