@@ -51,7 +51,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="w-full bg-[#e8e8e8]">
+      <div className="w-full bg-gray-100">
         <section className="max-w-6xl mx-auto pt-8 pb-16 px-4 sm:px-6">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8 text-center text-black">
             Featured E-Bikes
