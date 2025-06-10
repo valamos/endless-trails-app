@@ -41,7 +41,7 @@ export default function Navbar() {
             />
           </svg>
         </button>
-        <ul className="hidden md:flex gap-6 text-gray-900">
+        <ul className="hidden md:flex gap-6 text-gray-900 text-lg">
           <li>
             <Link href="/" className="hover:text-gray-600 transition-colors">
               Home
@@ -81,7 +81,7 @@ export default function Navbar() {
         onClick={toggleMenu}
       >
         <ul
-          className={`fixed top-0 left-0 w-64 bg-gray-100 h-full p-6 space-y-4 text-gray-900 transform transition-transform duration-300 md:hidden ${
+          className={`fixed top-0 left-0 w-64 bg-gray-100 h-full p-6 space-y-4 text-gray-900 text-lg transform transition-transform duration-300 md:hidden ${
             isOpen ? "translate-x-0" : "-translate-x-full"
           }`}
           onClick={(e) => e.stopPropagation()}

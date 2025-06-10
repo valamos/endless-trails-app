@@ -121,7 +121,7 @@ export default function ImageSlider({ items, title, description, price }: ImageS
           </ul>
         )}
         {price && (
-          <p className="text-cyan-400 font-semibold mt-2 text-sm sm:text-base">
+          <p className="text-blue-700 font-semibold mt-2 text-sm sm:text-base">
             {price}
           </p>
         )}
