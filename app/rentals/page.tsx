@@ -31,7 +31,7 @@ export default function Rentals() {
   return (
     <div className="container mx-auto py-8">
       <h1 className="text-2xl font-semibold text-center">Rentals</h1>
-      <SliderGrid groups={sliderGroups} />
+      <SliderGrid groups={sliderGroups} className="md:grid-cols-1 justify-items-center" />
     </div>
   );
 }
