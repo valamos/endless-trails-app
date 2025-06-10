@@ -8,12 +8,11 @@ interface SliderGroup extends SlideInfo {
 
 interface SliderGridProps {
   groups: SliderGroup[];
-  className?: string;
 }
 
-export default function SliderGrid({ groups, className }: SliderGridProps) {
+export default function SliderGrid({ groups }: SliderGridProps) {
   return (
-    <div className={`container mx-auto grid gap-8 py-8 md:grid-cols-2 ${className ?? ""}`.trim()}>
+    <div className="container mx-auto grid gap-8 py-8 md:grid-cols-2">
       {groups.map((group, idx) => (
         <ImageSlider key={idx} {...group} />
       ))}
