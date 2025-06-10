@@ -30,7 +30,7 @@ const sliderGroups: SliderGroup[] = [
 export default function Rentals() {
   return (
     <div className="container mx-auto py-8">
-      <h1 className="text-2xl font-semibold text-center">Rentals</h1>
+      <h1 className="text-3xl font-semibold text-center">Rentals</h1>
       <SliderGrid groups={sliderGroups} />
     </div>
   );
