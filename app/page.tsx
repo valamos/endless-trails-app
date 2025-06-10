@@ -80,9 +80,6 @@ export default function Home() {
               />
             </div>
             <div className="w-full lg:w-1/2">
-              <h3 className="text-xl sm:text-2xl font-medium text-gray-900 mb-4">
-                Our Passion for Electric Adventures
-              </h3>
               <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
                 I wasn’t always a biker—I enjoy the outdoors probably more than the average person (hunting, tending to my farm, working), 
                 but I never found myself biking. As I age and my joints don’t work the way they used to, I find myself looking for alternative methods of exercising. 
