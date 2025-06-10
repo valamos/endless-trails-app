@@ -126,7 +126,7 @@ const sliderGroups: SliderGroup[] = [
 
 export default function ShopNew() {
   return (
-    <div className="shop-new bg-white">
+    <div className="shop-newcontainer mx-auto py-8">
       <h1 className="text-2xl font-semibold text-center pt-8 text-black">Shop New Bikes</h1>
       <SliderGrid groups={sliderGroups} />
     </div>
