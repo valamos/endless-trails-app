@@ -16,7 +16,7 @@ const bikes = [
     src: "/images/bluediscover-1-768x485.png",
   },
   {
-    title: "Velotric Nobmad",
+    title: "Velotric Nomad",
     description: "Conquer any terrain.",
     price: "$1,499",
     src: "/images/greynomad-1-768x492.png",
@@ -60,6 +60,40 @@ export default function Home() {
             {bikes.map((bike) => (
               <BikeCard key={bike.title} {...bike} />
             ))}
+          </div>
+        </section>
+      </div>
+
+      <div className="w-full bg-white">
+        <section className="max-w-6xl mx-auto py-12 px-4 sm:px-6">
+          <h2 className="text-2xl sm:text-3xl font-semibold mb-10 text-center text-black">
+            Local with a passion for E-Bikes
+          </h2>
+          <div className="flex flex-col lg:flex-row items-center gap-6 sm:gap-10">
+            <div className="w-full lg:w-1/2">
+              <Image
+                src="/images/TUB-rotated-1.jpg"
+                alt="About Endless Trails E-Bikes"
+                width={600}
+                height={500}
+                className="w-full h-auto max-h-[400px] sm:max-h-[500px] object-contain rounded-lg"
+              />
+            </div>
+            <div className="w-full lg:w-1/2">
+              <h3 className="text-xl sm:text-2xl font-medium text-gray-900 mb-4">
+                Our Passion for Electric Adventures
+              </h3>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed">
+                I wasn’t always a biker—I enjoy the outdoors probably more than the average person (hunting, tending to my farm, working), 
+                but I never found myself biking. As I age and my joints don’t work the way they used to, I find myself looking for alternative methods of exercising. 
+                Enter: the E-bike.
+              </p>
+              <p className="text-gray-600 text-base sm:text-lg leading-relaxed mt-4">
+                It can be used for so many thing—getting to work, hauling groceries, or my favorite way: riding to the beach. 
+                Because it has several settings, you can use as much or as little assistance as needed. As one can imagine, the extra assistance meant my knees were thanking me. 
+                E-biking changed my health and my life, and I want to share this same enrichment with the rest of my community.
+              </p>
+            </div>
           </div>
         </section>
       </div>
