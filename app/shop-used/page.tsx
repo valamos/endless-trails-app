@@ -1,11 +1,8 @@
 import SliderGrid from "../../components/SliderGrid";
-import type { SlideItem } from "../../components/ImageSlider";
+import type { SlideItem, SlideInfo } from "../../components/ImageSlider";
 
-interface SliderGroup {
+interface SliderGroup extends SlideInfo {
   items: SlideItem[];
-  title: string;
-  description: string | string[];
-  price: string;
 }
 
 const sliderGroups: SliderGroup[] = [
@@ -23,6 +20,7 @@ const sliderGroups: SliderGroup[] = [
       "Rear view mirror",
     ],
     price: "$999.99",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -36,6 +34,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Silver",
     ],
     price: "$1499.99",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -47,6 +46,7 @@ const sliderGroups: SliderGroup[] = [
       "75 Miles",
     ],
     price: "$1499.99",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -58,6 +58,7 @@ const sliderGroups: SliderGroup[] = [
       "New Controller",
     ],
     price: "$999.99",
+    showPurchaseLink: true,
   },
 ];
 

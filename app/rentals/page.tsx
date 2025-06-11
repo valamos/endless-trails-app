@@ -1,11 +1,8 @@
 import SliderGrid from "../../components/SliderGrid";
-import type { SlideItem } from "../../components/ImageSlider";
+import type { SlideItem, SlideInfo } from "../../components/ImageSlider";
 
-interface SliderGroup {
+interface SliderGroup extends SlideInfo {
   items: SlideItem[];
-  title: string;
-  description: string | string[];
-  price: string;
 }
 
 const sliderGroups: SliderGroup[] = [

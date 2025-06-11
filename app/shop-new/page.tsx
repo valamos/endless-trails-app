@@ -1,11 +1,8 @@
 import SliderGrid from "../../components/SliderGrid";
-import type { SlideItem } from "../../components/ImageSlider";
+import type { SlideItem, SlideInfo } from "../../components/ImageSlider";
 
-interface SliderGroup {
+interface SliderGroup extends SlideInfo {
   items: SlideItem[];
-  title: string;
-  description: string | string[];
-  price: string;
 }
 
 const sliderGroups: SliderGroup[] = [
@@ -26,6 +23,7 @@ const sliderGroups: SliderGroup[] = [
       "Free Extra Battery and Suspension Seat post!",
     ],
     price: "$1299.00",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -39,6 +37,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Silver",
     ],
     price: "$1,299.00",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -52,6 +51,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Black",
     ],
     price: "$329.00",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -66,6 +66,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Gray",
     ],
     price: "$1899.00",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -82,6 +83,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Forest (step through) Gray (high step)",
     ],
     price: "$1599.00",
+    showPurchaseLink: true,
   },
   {
     items: [
@@ -102,8 +104,9 @@ const sliderGroups: SliderGroup[] = [
       "Color: Sand",
     ],
     price: "$1,299.00",
+    showPurchaseLink: true,
   },
-    {
+  {
     items: [
       { src: "/images/Aventure2-camo1-768x512.jpg" },
       { src: "/images/Aventure2-camo2-768x512.jpg" },
@@ -121,7 +124,8 @@ const sliderGroups: SliderGroup[] = [
       "Color: Camo (shown)",
     ],
     price: "$1,999.00",
-  },    
+    showPurchaseLink: true,
+  },
 ];
 
 export default function ShopNew() {
