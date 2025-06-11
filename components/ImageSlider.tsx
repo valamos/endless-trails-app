@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 export interface SlideItem {
   src: string;
@@ -19,6 +20,8 @@ export interface SlideInfo {
   description?: string | string[];
   /** Price shown under the description. */
   price?: string;
+  /** Display purchase link below the price when true. */
+  showPurchaseLink?: boolean;
 }
 
 interface ImageSliderProps extends SlideInfo {
@@ -26,7 +29,7 @@ interface ImageSliderProps extends SlideInfo {
   items: SlideItem[];
 }
 
-export default function ImageSlider({ items, title, description, price }: ImageSliderProps) {
+export default function ImageSlider({ items, title, description, price, showPurchaseLink }: ImageSliderProps) {
   const [index, setIndex] = useState(0);
 
   useEffect(() => {
@@ -124,6 +127,16 @@ export default function ImageSlider({ items, title, description, price }: ImageS
           <p className="text-blue-700 font-semibold mt-2 text-sm sm:text-base">
             {price}
           </p>
+        )}
+        {showPurchaseLink && (
+          <div className="mt-4">
+            <Link
+              href="/contact"
+              className="inline-block px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm sm:text-base"
+            >
+              Click for Purchasing Options
+            </Link>
+          </div>
         )}
       </div>
     </div>
