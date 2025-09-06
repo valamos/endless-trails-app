@@ -51,7 +51,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="relative mt-8">
+           <div className="relative mt-8">
         <Image
           src="/images/rentals.jpg"
           alt="Rentals ready for the weekend"
