@@ -1,15 +1,13 @@
 import Image from "next/image";
-import Link from "next/link";
 
 interface BikeCardProps {
   src: string;
   title: string;
   description: string;
   price: string;
-  showPurchaseLink?: boolean;
 }
 
-export default function BikeCard({ src, title, description, price, showPurchaseLink }: BikeCardProps) {
+export default function BikeCard({ src, title, description, price }: BikeCardProps) {
   return (
     <div className="bg-gray-100 rounded-lg shadow-lg overflow-hidden flex flex-col">
       <div className="relative w-full h-48 sm:h-64">
@@ -31,16 +29,6 @@ export default function BikeCard({ src, title, description, price, showPurchaseL
         <p className="text-blue-700 font-semibold text-base sm:text-lg">
           {price}
         </p>
-        {showPurchaseLink && (
-          <div className="mt-4">
-            <Link
-              href="/contact"
-              className="inline-block px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm sm:text-base"
-            >
-              Click for Purchasing Options
-            </Link>
-          </div>
-        )}
       </div>
     </div>
   );

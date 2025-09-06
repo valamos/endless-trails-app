@@ -8,21 +8,18 @@ const bikes = [
     description: "One left in stock! Color as shown.",
     price: "$1,299",
     src: "/images/Aventure-Step-sand-4-768x512.jpg",
-    showPurchaseLink: true,
   },
   {
     title: "Velotric Discover 2",
     description: "Navigate the streets with ease and style.",
     price: "$1,999",
     src: "/images/bluediscover-1-768x485.png",
-    showPurchaseLink: true,
   },
   {
     title: "Velotric Nomad",
     description: "Conquer any terrain.",
     price: "$1,499",
     src: "/images/greynomad-1-768x492.png",
-    showPurchaseLink: true,
   },
 ];
 
