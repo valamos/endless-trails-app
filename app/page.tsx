@@ -51,6 +51,21 @@ export default function Home() {
         </div>
       </div>
 
+      <div className="relative mt-8">
+        <Image
+          src="/images/rentals.jpg"
+          alt="Rentals ready for the weekend"
+          width={1200}
+          height={300}
+          className="w-full h-[200px] sm:h-[300px] md:h-[400px] object-cover object-center"
+        />
+        <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-4">
+          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
+            Four Rentals ready for the weekend, Save your spots now by calling Ron!
+          </p>
+        </div>
+      </div>
+
       <div className="w-full bg-gray-100">
         <section className="max-w-6xl mx-auto pt-8 pb-16 px-4 sm:px-6">
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8 text-center text-black">
