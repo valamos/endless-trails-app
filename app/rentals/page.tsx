@@ -11,6 +11,8 @@ interface SliderGroup {
 const sliderGroups: SliderGroup[] = [
   {
     items: [
+      { src: "/images/rentals.jpg" },
+      { src: "/images/bikesinshed.jpg" },
       { src: "/images/IMG_0590-773x1024.jpg" },
       { src: "/images/IMG_0591-772x1024.jpg" },
       { src: "/images/IMG_0650.jpg" },
