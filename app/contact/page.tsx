@@ -43,6 +43,13 @@ export default function Contact() {
   return (
     <div className="max-w-2xl mx-auto p-6 bg-gray-100 rounded-lg shadow-lg mt-8 mb-8">
       <h1 className="text-3xl font-bold mb-6 text-center text-gray-800">Contact Us</h1>
+      <div className="flex justify-center mb-6">
+        <img
+          src="/images/Ron.jpg"
+          alt="Ron posing with an electric bike inside the Endless Trails shop"
+          className="w-full max-w-md rounded-lg shadow-md"
+        />
+      </div>
       {submitted ? (
         <div
           className={`flex justify-center items-center p-4 rounded-lg transition-all duration-300 ${
