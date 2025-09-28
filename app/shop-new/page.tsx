@@ -83,45 +83,6 @@ const sliderGroups: SliderGroup[] = [
     ],
     price: "$1599.00",
   },
-  {
-    items: [
-      { src: "/images/Aventure-Step-sand-1-768x512.jpeg" },
-      { src: "/images/Aventure-Step-sand-2-768x512.jpeg" },
-      { src: "/images/Aventure-Step-sand-3-768x512.jpg" },
-      { src: "/images/Aventure-Step-sand-4-768x512.jpg" },
-      { src: "/images/Aventure-Step-sand-5-768x512.jpg" },
-    ],
-    title: "Aventure Step-Through Ebike",
-    description: [
-      "400 lbs Max Load",
-      "750W Power Motor",
-      "28 Mph Top Speed",
-      "4″ Fat Tires",
-      "iOS, Android Compatible",
-      "Size: M/L 5’8″ – 6’2″",
-      "Color: Sand",
-    ],
-    price: "$1,299.00",
-  },
-    {
-    items: [
-      { src: "/images/Aventure2-camo1-768x512.jpg" },
-      { src: "/images/Aventure2-camo2-768x512.jpg" },
-      { src: "/images/Aventure2-camo3-768x512.jpg" },
-      { src: "/images/Aventure2-camo4-768x512.jpg" },
-    ],
-    title: "Aventure.2 Ebike",
-    description: [
-      "400 lbs Payload Capacity",
-      "750W Power Motor",
-      "28 Mph Top Speed",
-      "Up to 60 Mile Range",
-      "4″ Fat Tires",
-      "iOS, Android Compatible",
-      "Color: Camo (shown)",
-    ],
-    price: "$1,999.00",
-  },    
 ];
 
 export default function ShopNew() {

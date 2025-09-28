@@ -4,12 +4,6 @@ import Link from "next/link";
 
 const bikes = [
   {
-    title: "Velotric Adventure Step Through",
-    description: "One left in stock! Color as shown.",
-    price: "$1,299",
-    src: "/images/Aventure-Step-sand-4-768x512.jpg",
-  },
-  {
     title: "Velotric Discover 2",
     description: "Navigate the streets with ease and style.",
     price: "$1,999",
@@ -71,9 +65,11 @@ export default function Home() {
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8 text-center text-black">
             Featured E-Bikes
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 justify-items-center mx-auto">
             {bikes.map((bike) => (
-              <BikeCard key={bike.title} {...bike} />
+              <div key={bike.title} className="w-full max-w-sm">
+                <BikeCard {...bike} />
+              </div>
             ))}
           </div>
         </section>
