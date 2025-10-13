@@ -71,6 +71,7 @@ const sliderGroups: SliderGroup[] = [
       "Dual mirrors",
       "Front and Rear rack",
       "Color: Grey",
+      "I love Farren Most,"
     ],
     price: "$999.99",
   },
