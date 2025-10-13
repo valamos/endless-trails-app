@@ -61,9 +61,9 @@ const sliderGroups: SliderGroup[] = [
   },
   {
     items: [
-      { src: "/images/Trike-Corner.jpg" },
-      { src: "/images/Trike-Side.jpg" },
-      { src: "/images/Trike-Controller.jpg"}
+      { src: "/images/Trike Corner.jpg" },
+      { src: "/images/Trike Side.jpg" },
+      { src: "/images/Trike Controller.jpg"}
     ],
     title: "Lectric XP Trike",
     description: [
