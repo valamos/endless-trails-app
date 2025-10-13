@@ -72,7 +72,7 @@ const sliderGroups: SliderGroup[] = [
       "Front and Rear rack",
       "Color: Grey",
     ],
-    price: "$999.00",
+    price: "$999.99",
   },
 ];
 
