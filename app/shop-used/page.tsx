@@ -59,6 +59,21 @@ const sliderGroups: SliderGroup[] = [
     ],
     price: "$999.99",
   },
+  {
+    items: [
+      { src: "/images/Trike-Corner.jpg" },
+      { src: "/images/Trike-Side.jpg" },
+      { src: "/images/Trike-Controller.jpg"}
+    ],
+    title: "Lectric XP Trike",
+    description: [
+      "453 miles",
+      "Dual mirrors",
+      "Front and Rear rack",
+      "Color: Grey",
+    ],
+    price: "$999.00",
+  },
 ];
 
 export default function ShopUsed() {
