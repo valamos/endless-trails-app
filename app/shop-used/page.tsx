@@ -9,21 +9,7 @@ interface SliderGroup {
 }
 
 const sliderGroups: SliderGroup[] = [
-  {
-    items: [
-      { src: "/images/radside-768x1024.jpg" },
-      { src: "/images/radright-768x1024.jpg" },
-      { src: "/images/radleft.jpg" },
-      { src: "/images/radcargocontroller.jpg" },
-    ],
-    title: "Rad Cargo",
-    description: [
-      "Under 1000 miles",
-      "Rear safety seat for the kids/grandkids",
-      "Rear view mirror",
-    ],
-    price: "$999.99",
-  },
+
   {
     items: [
       { src: "/images/Juiced-cross-768x1024.jpg" },
