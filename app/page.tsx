@@ -4,17 +4,23 @@ import Link from "next/link";
 
 const bikes = [
   {
-    title: "Velotric Discover 2",
-    description: "Navigate the streets with ease and style.",
-    price: "$1,999",
-    src: "/images/bluediscover-1-768x485.png",
+    title: "Birch Hunters Grolar AWD Hunting Bike",
+    description: "Fender rack included",
+    price: "$3,299",
+    src: "/images/Birch-Hunters-Bike.jpg",
+  },
+   {
+    title: "Nomad 2 Step Thru",
+    description: "",
+    price: "$1,899",
+    src: "/images/nomad-2-step-thru.jpg",
   },
   {
-    title: "Velotric Nomad",
-    description: "Conquer any terrain.",
-    price: "$1,499",
-    src: "/images/greynomad-1-768x492.png",
-  },
+    title: "Nomad 2x Step Thru",
+    description: "",
+    price: "$2,399",
+    src: "/images/nomad-2x-step-thru.jpg",
+  }
 ];
 
 export default function Home() {
@@ -55,7 +61,17 @@ export default function Home() {
         />
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-4">
           <p className="text-white text-lg sm:text-2xl font-semibold text-center">
-            Four Rentals ready for the weekend, Save your spots now by calling Ron!
+            Birch Hunters Grolar AWD Hunting Bike
+          </p>
+          <br></br>
+          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
+            Demo Model in stock ready to test ride
+          </p>
+          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
+            Get out now for shed hunting and the upcoming Turkey season
+          </p>
+          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
+            Cover more ground in silence.
           </p>
         </div>
       </div>
@@ -65,7 +81,7 @@ export default function Home() {
           <h2 className="text-2xl sm:text-3xl font-semibold mb-8 text-center text-black">
             Featured E-Bikes
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 justify-items-center mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 justify-items-center mx-auto">
             {bikes.map((bike) => (
               <div key={bike.title} className="w-full max-w-sm">
                 <BikeCard {...bike} />

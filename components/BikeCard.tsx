@@ -20,9 +20,9 @@ export default function BikeCard({ src, title, description, price }: BikeCardPro
         />
       </div>
       <div className="p-4 flex flex-col">
-        <h3 className="text-lg sm:text-xl font-semibold mb-1 text-gray-900">
+        <h4 className="text-md sm:text-md font-semibold mb-1 text-gray-900">
           {title}
-        </h3>
+        </h4>
         <p className="text-sm sm:text-base text-gray-800 mb-2 flex-grow">
           {description}
         </p>

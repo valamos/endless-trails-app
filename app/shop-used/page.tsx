@@ -9,7 +9,17 @@ interface SliderGroup {
 }
 
 const sliderGroups: SliderGroup[] = [
-
+  {
+    items: [
+      { src: "/images/Addmotor-1.jpeg" },
+      { src: "/images/Addmotor-2.jpeg" },
+      { src: "/images/Addmotor-3.jpeg"},
+      { src: "/images/Addmotor-4.jpeg"}
+    ],
+    title: "Addmotor Fat Tire",
+    description: [],
+    price: "$999.99",
+  },
   {
     items: [
       { src: "/images/Juiced-cross-768x1024.jpg" },
@@ -58,8 +68,8 @@ const sliderGroups: SliderGroup[] = [
       "Front and Rear rack",
       "Color: Grey",
     ],
-    price: "$999.99",
-  },
+    price: "$899.99",
+  }
 ];
 
 export default function ShopUsed() {

@@ -11,6 +11,30 @@ interface SliderGroup {
 const sliderGroups: SliderGroup[] = [
   {
     items: [
+      { src: "/images/Birch-Hunters-Bike.jpg" },
+    ],
+    title: "Birch Hunters Grolar AWD Hunting Bike",
+    description: ["Fender rack included"],
+    price: "$3299",
+  },
+    {
+    items: [
+      { src: "/images/nomad-2-step-thru.jpg" },
+    ],
+    title: "Nomad 2 Step Thru",
+    description: [],
+    price: "$1899",
+  },
+    {
+    items: [
+      { src: "/images/nomad-2x-step-thru.jpg" },
+    ],
+    title: "Nomad 2x Step Thru",
+    description: [],
+    price: "$2399",
+  },
+  {
+    items: [
       { src: "/images/Aventure-black3-1024x682.jpg" }
     ],
     title: "Aventon Aventure",
@@ -66,23 +90,7 @@ const sliderGroups: SliderGroup[] = [
       "Color: Gray",
     ],
     price: "$1899.00",
-  },
-  {
-    items: [
-      { src: "/images/forestst-1-768x461.png" },
-      { src: "/images/greynomad-1-768x492.png" },
-    ],
-    title: "Velotric Nomad",
-    description: [
-      "440 lbs Max Load",
-      "750W Power Motor",
-      "25 Mph Top Speed",
-      "Up to 55 Mile Range",
-      "Fat Tires",
-      "Color: Forest (step through) Gray (high step)",
-    ],
-    price: "$1599.00",
-  },
+  }
 ];
 
 export default function ShopNew() {
