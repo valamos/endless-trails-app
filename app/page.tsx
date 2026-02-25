@@ -60,18 +60,15 @@ export default function Home() {
           className="w-full h-[200px] sm:h-[300px] md:h-[400px] object-cover object-[center_28%]"
         />
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/50 p-4">
-          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
+          <h1 className="text-white text-lg sm:text-2xl font-semibold text-center">
             Birch Hunters Grolar AWD Hunting Bike
-          </p>
-          <br></br>
+          </h1>
           <p className="text-white text-lg sm:text-2xl font-semibold text-center">
-            Demo Model in stock ready to test ride
-          </p>
-          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
-            Get out now for shed hunting and the upcoming Turkey season
-          </p>
-          <p className="text-white text-lg sm:text-2xl font-semibold text-center">
-            Cover more ground in silence.
+            <span>Demo Model in stock ready to test ride</span>
+            <br></br>
+            <span>Get out now for shed hunting and the upcoming Turkey season</span>
+            <br></br>
+            <span>Cover more ground in silence.</span>
           </p>
         </div>
       </div>
