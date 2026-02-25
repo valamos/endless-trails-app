@@ -76,6 +76,7 @@ export default function ShopUsed() {
   return (
     <div className="container mx-auto py-8">
       <h1 className="text-3xl font-semibold text-center">Shop Used Bikes</h1>
+      <p className="text-center">Rad Rover Clearance - All bikes in stock $999</p>
       <SliderGrid groups={sliderGroups} />
     </div>
   );

@@ -5,18 +5,18 @@ import Link from "next/link";
 const bikes = [
   {
     title: "Birch Hunters Grolar AWD Hunting Bike",
-    description: "Fender rack included",
+    description: "Fender's rack's included",
     price: "$3,299",
     src: "/images/Birch-Hunters-Bike.jpg",
   },
    {
-    title: "Nomad 2 Step Thru",
+    title: "Velotric Nomad 2 Step Thru",
     description: "",
     price: "$1,899",
     src: "/images/nomad-2-step-thru.jpg",
   },
   {
-    title: "Nomad 2x Step Thru",
+    title: "Velotric Nomad 2x Step Thru",
     description: "",
     price: "$2,399",
     src: "/images/nomad-2x-step-thru.jpg",

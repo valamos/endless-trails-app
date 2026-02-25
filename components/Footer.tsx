@@ -6,8 +6,11 @@ export default function Footer() {
       <div className="container mx-auto px-4 flex flex-col gap-6 md:flex-row md:justify-between md:items-center">
         <div className="text-center md:text-left">
           <h2 className="text-base font-semibold mb-2 sm:text-lg">Location</h2>
-          <p className="text-sm sm:text-base">1199 Mountain View Dr</p>
-          <p className="text-sm sm:text-base">Quakertown, PA 18951</p>
+          <p className="text-sm sm:text-base">
+            <span>1199 Mountain View Dr</span>
+            <br></br> 
+            <span>Quakertown, PA 18951</span>
+          </p>
         </div>
         <div className="flex flex-col items-center">
           <Image 

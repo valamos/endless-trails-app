@@ -14,14 +14,14 @@ const sliderGroups: SliderGroup[] = [
       { src: "/images/Birch-Hunters-Bike.jpg" },
     ],
     title: "Birch Hunters Grolar AWD Hunting Bike",
-    description: ["Fender rack included"],
+    description: ["Fender's rack's included"],
     price: "$3299",
   },
     {
     items: [
       { src: "/images/nomad-2-step-thru.jpg" },
     ],
-    title: "Nomad 2 Step Thru",
+    title: "Velotric Nomad 2 Step Thru",
     description: [],
     price: "$1899",
   },
@@ -29,7 +29,7 @@ const sliderGroups: SliderGroup[] = [
     items: [
       { src: "/images/nomad-2x-step-thru.jpg" },
     ],
-    title: "Nomad 2x Step Thru",
+    title: "Velotric Nomad 2x Step Thru",
     description: [],
     price: "$2399",
   },
